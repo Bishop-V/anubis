@@ -8,7 +8,7 @@
 ! tag: docs | Official docs | #2f5fae | Documentation published by the project or vendor itself.
 !
 ! Made from DevDocs's scrapers (https://github.com/freeCodeCamp/devdocs),
-! commit 9bb3d79e439cef30570435b2141e7632b63224b4, whose code is under the Mozilla Public License 2.0
+! commit 6742d1ea5a834697e990fceeb98fe110b331eb8e, whose code is under the Mozilla Public License 2.0
 ! (https://mozilla.org/MPL/2.0/).
 ! Each rule is an address a scraper reads its docs from. A docs site's whole host
 ! is tagged; docs on a project's main site only under their path ("/docs").
@@ -31,7 +31,6 @@
 /c^$site=en.cppreference.com,tag=docs,boost=1 # DevDocs collects the docs for C here.
 /clojure^$site=clojure.github.io,tag=docs,boost=1 # DevDocs collects the docs for Clojure here.
 /cmake^$site=cmake.org,tag=docs,boost=1 # DevDocs collects the docs for CMake here.
-/commands^$site=redis.io,tag=docs,boost=1 # DevDocs collects the docs for Redis here.
 /cpp^$site=en.cppreference.com,tag=docs,boost=1 # DevDocs collects the docs for C++ here.
 /dist^$site=nodejs.org,tag=docs,boost=1 # DevDocs collects the docs for Node.js here.
 /doc^$site=getcomposer.org,tag=docs,boost=1 # DevDocs collects the docs for Composer here.
@@ -59,7 +58,7 @@
 /docs^$site=kubernetes.io,tag=docs,boost=1 # DevDocs collects the docs for Kubectl, Kubernetes here.
 /docs^$site=lit.dev,tag=docs,boost=1 # DevDocs collects the docs for Lit here.
 /docs^$site=lodash.com,tag=docs,boost=1 # DevDocs collects the docs for lodash here.
-/docs^$site=marionettejs.com,tag=docs,boost=1 # DevDocs collects the docs for Marionette.js here.
+/docs^$site=mariadb.com,tag=docs,boost=1 # DevDocs collects the docs for MariaDB here.
 /docs^$site=modernizr.com,tag=docs,boost=1 # DevDocs collects the docs for Modernizr here.
 /docs^$site=mongoosejs.com,tag=docs,boost=1 # DevDocs collects the docs for Mongoose here.
 /docs^$site=nextjs.org,tag=docs,boost=1 # DevDocs collects the docs for Next.js here.
@@ -75,6 +74,7 @@
 /docs^$site=rabbitmq.com,tag=docs,boost=1 # DevDocs collects the docs for RabbitMQ here.
 /docs^$site=reactnative.dev,tag=docs,boost=1 # DevDocs collects the docs for React Native here.
 /docs^$site=reactrouterdotcom.fly.dev,tag=docs,boost=1 # DevDocs collects the docs for React Router here.
+/docs^$site=redis.io,tag=docs,boost=1 # DevDocs collects the docs for Redis here.
 /docs^$site=relay.dev,tag=docs,boost=1 # DevDocs collects the docs for Relay here.
 /docs^$site=requirejs.org,tag=docs,boost=1 # DevDocs collects the docs for RequireJS here.
 /docs^$site=scikit-image.org,tag=docs,boost=1 # DevDocs collects the docs for scikit-image here.
@@ -83,7 +83,7 @@
 /docs^$site=tailwindcss.com,tag=docs,boost=1 # DevDocs collects the docs for Tailwind CSS here.
 /docs^$site=threejs.org,tag=docs,boost=1 # DevDocs collects the docs for Three.js here.
 /docs^$site=typst.app,tag=docs,boost=1 # DevDocs collects the docs for Typst here.
-/docs^$site=vagrantup.com,tag=docs,boost=1 # DevDocs collects the docs for Vagrant here.
+/docs^$site=v4.marionettejs.com,tag=docs,boost=1 # DevDocs collects the docs for Marionette.js here.
 /docs^$site=varnish-cache.org,tag=docs,boost=1 # DevDocs collects the docs for Varnish here.
 /docs^$site=vertx.io,tag=docs,boost=1 # DevDocs collects the docs for Vert.x here.
 /docs^$site=webpack.github.io,tag=docs,boost=1 # DevDocs collects the docs for webpack here.
@@ -94,16 +94,13 @@
 /dox^$site=eigen.tuxfamily.org,tag=docs,boost=1 # DevDocs collects the docs for Eigen3 here.
 /enzyme^$site=enzymejs.github.io,tag=docs,boost=1 # DevDocs collects the docs for Enzyme here.
 /github^$site=rubydoc.info,tag=docs,boost=1 # DevDocs collects the docs for Padrino here.
-/gtk4^$site=developer-old.gnome.org,tag=docs,boost=1 # DevDocs collects the docs for GTK here.
 /haproxy-dconv^$site=cbonte.github.io,tag=docs,boost=1 # DevDocs collects the docs for HAProxy here.
 /HTML^$site=gnucobol.sourceforge.io,tag=docs,boost=1 # DevDocs collects the docs for GnuCOBOL here.
-/kb^$site=mariadb.com,tag=docs,boost=1 # DevDocs collects the docs for MariaDB here.
 /linux^$site=man7.org,tag=docs,boost=1 # DevDocs collects the docs for Linux man pages here.
 /liquid^$site=shopify.github.io,tag=docs,boost=1 # DevDocs collects the docs for Liquid here.
 /man^$site=tcl-lang.org,tag=docs,boost=1 # DevDocs collects the docs for Tcl/Tk here.
 /manual^$site=jqlang.org,tag=docs,boost=1 # DevDocs collects the docs for jq here.
 /manual^$site=lua.org,tag=docs,boost=1 # DevDocs collects the docs for Lua here.
-/manual^$site=nixos.org,tag=docs,boost=1 # DevDocs collects the docs for Nix here.
 /manual^$site=ocaml.org,tag=docs,boost=1 # DevDocs collects the docs for OCaml here.
 /manual^$site=php.net,tag=docs,boost=1 # DevDocs collects the docs for PHP here.
 /manual^$site=phpunit.de,tag=docs,boost=1 # DevDocs collects the docs for PHPUnit here.
@@ -146,9 +143,10 @@ $site=code.angularjs.org,tag=docs,boost=1 # DevDocs collects the docs for Angula
 $site=codecept.io,tag=docs,boost=1 # DevDocs collects the docs for CodeceptJS here.
 $site=coffeescript.org,tag=docs,boost=1 # DevDocs collects the docs for CoffeeScript here.
 $site=cycle.js.org,tag=docs,boost=1 # DevDocs collects the docs for Cycle.js here.
+$site=d3js.org,tag=docs,boost=1 # DevDocs collects the docs for D3.js here.
 $site=date-fns.org,tag=docs,boost=1 # DevDocs collects the docs for date-fns here.
 $site=developer.gnome.org,tag=docs,boost=1 # DevDocs collects the docs for GTK here.
-$site=developer.hashicorp.com,tag=docs,boost=1 # DevDocs collects the docs for Terraform here.
+$site=developer.hashicorp.com,tag=docs,boost=1 # DevDocs collects the docs for Terraform, Vagrant here.
 $site=developer.mozilla.org,tag=docs,boost=1 # DevDocs collects the docs for CSS, HTML, JavaScript, SVG, Web APIs, Web Extensions, XSLT & XPath here.
 $site=developer.wordpress.org,tag=docs,boost=1 # DevDocs collects the docs for WordPress here.
 $site=django-rest-framework.org,tag=docs,boost=1 # DevDocs collects the docs for Django REST Framework here.
@@ -166,6 +164,7 @@ $site=docs.djangoproject.com,tag=docs,boost=1 # DevDocs collects the docs for Dj
 $site=docs.docker.com,tag=docs,boost=1 # DevDocs collects the docs for Docker here.
 $site=docs.godotengine.org,tag=docs,boost=1 # DevDocs collects the docs for Godot here.
 $site=docs.groovy-lang.org,tag=docs,boost=1 # DevDocs collects the docs for Groovy here.
+$site=docs.gtk.org,tag=docs,boost=1 # DevDocs collects the docs for GTK here.
 $site=docs.haproxy.org,tag=docs,boost=1 # DevDocs collects the docs for HAProxy here.
 $site=docs.influxdata.com,tag=docs,boost=1 # DevDocs collects the docs for InfluxData here.
 $site=docs.julialang.org,tag=docs,boost=1 # DevDocs collects the docs for Julia here.
